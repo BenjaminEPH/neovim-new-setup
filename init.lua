@@ -49,10 +49,14 @@ vim.api.nvim_create_autocmd("FileType", {
     callback = function() vim.treesitter.start() end,
 })
 
+require("poimandres").setup()
+vim.cmd.colorscheme("poimandres")
+
 require("options")
 require("keymaps")
 require("lsp")
 require("plugins")
 require("statusline")
+require("starter")
 require("poimandres").setup()
 vim.cmd.colorscheme("poimandres")
